@@ -1,53 +1,211 @@
-# InCaseMap: oro pavojus, priedangų ir slėptuvių žemėlapis
 
-InCaseMap – interaktyvus žemėlapis ir informacijos įrankis, padedantis rasti priedangas, slėptuves, perspėjimus apie oro pavojų ir kitą aktualią informaciją. Žemėlapyje galima pasirinkti skirtingus sluoksnius pagal situaciją ir vietą.
+# InCaseMap | Oro pavojus, priedangų ir slėptuvių žemėlapis Lietuvoje
 
-[Žemėlapis](https://app.incasemap.com/map) · [Oro pavojus ir šaltiniai](https://incasemap.com/ar-dabar-oro-pavojus#saltiniai-gyvai) · [Svetainė](https://incasemap.com/)
+InCaseMap yra Lietuvoje sukurta nemokama civilinės saugos, oro pavojaus stebėjimo, transporto ir geografinių duomenų platforma.
+
+Viename interaktyviame žemėlapyje pateikiami gyventojų perspėjimai, priedangos, evakuacijos punktai, transporto informacija, kelių trikdžiai, pasienio punktai, orų duomenys ir kita infrastruktūra.
+
+InCaseMap prieinama interneto naršyklėje, Android ir iOS įrenginiuose. Mobiliojoje programėlėje atsisiųstus žemėlapius galima naudoti be interneto ryšio.
+
+## Pagrindinės nuorodos
+
+* [InCaseMap svetainė](https://incasemap.com/)
+* [Ar dabar oro pavojus Lietuvoje?](https://incasemap.com/ar-dabar-oro-pavojus)
+* [Interaktyvus žemėlapis](https://app.incasemap.com/)
+* [Priedangų žemėlapis](https://incasemap.com/priedangu-zemelapis)
+* [Slėptuvių žemėlapis](https://incasemap.com/sleptuviu-zemelapis)
+* [Atsisiųsti programėlę](https://incasemap.com/atsisiusti)
 
 ## Oro pavojus Lietuvoje
 
-Puslapis „Ar dabar oro pavojus?“ rodo informaciją pagal viešus šaltinius. Lietuvos pranešimams naudojami lt72.lt, LRT ir PAGD; jų šaltiniai tikrinami kas minutę.
+InCaseMap pateikia informaciją apie oro pavojaus būseną Lietuvoje, Latvijoje, Estijoje, Lenkijoje ir Suomijoje.
 
-Lenkijai naudojamas RCB, Latvijai, Estijai ir Suomijai – nacionaliniai transliuotojai; jie tikrinami kas dvi minutes. Iš antraščių nustatytos teritorijos žymimos apytiksliai.
+Platformoje galima peržiūrėti:
 
-Situacija gali keistis, o duomenys vėluoti. Kilus pavojui vadovaukitės naujausiais oficialiais institucijų pranešimais ir nurodymais.
+* Dabartinę oro pavojaus būseną.
+* Perspėjimus visose 60 Lietuvos savivaldybių.
+* Oro pavojaus paskelbimo ir atšaukimo laiką.
+* Ankstesnius oro pavojaus pranešimus.
+* Perspėjimų lygius ir teritorinę aprėptį.
+* Artimiausias priedangas.
+* Pranešimus apie oro pavojų telefone.
 
-## Priedangų ir slėptuvių žemėlapis
+Lietuvos oro pavojaus šaltiniai tikrinami kas minutę. Latvijos, Estijos, Lenkijos ir Suomijos šaltiniai tikrinami kas dvi minutes.
 
-Lietuvoje žemėlapyje galima peržiūrėti priedangas, slėptuves, evakuacijos punktus, sirenas ir kitus civilinės saugos sluoksnius. Slėptuvės pateikiamos atskirame KAS sluoksnyje – jos nėra tas pats, kas priedangos.
+InCaseMap nesavarankiškai nustato karines grėsmes ir nepakeičia oficialios gyventojų perspėjimo sistemos. Duomenys gali vėluoti, todėl būtina vadovautis atsakingų institucijų nurodymais.
 
-Neoficialios požeminės aikštelės rodomos atskirai ir nėra oficialių priedangų ar slėptuvių sąrašo pakaitalas. Patikrinkite objekto kortelę ir oficialią informaciją.
+Aktuali informacija: https://incasemap.com/ar-dabar-oro-pavojus
 
-Žemėlapyje taip pat yra vengtinų vietų ir visuomeninio radijo sluoksniai, paros laiko bei pritaikymo filtrai. Sluoksnių aprėptis ir duomenų aktualumas gali skirtis.
+## Priedangų, slėptuvių ir evakuacijos žemėlapis
 
-## Ką dar galima rasti žemėlapyje?
+Civilinės saugos infrastruktūra pateikiama atskirais geografiniais sluoksniais:
 
-**Pagalba ir paslaugos:** ligoninės, poliklinikos ir klinikos, vaistinės, policija, ugniagesiai ir bankomatai.
+* Priedangos.
+* Kolektyvinės apsaugos statiniai (KAS), programėlėje pateikiami slėptuvių sluoksnyje.
+* Evakuacijos punktai.
+* Gyventojų perspėjimo sirenos.
+* Daugiabučių namų rūsiai.
+* Požeminės automobilių aikštelės.
+* Visuomeninio radijo dažniai.
+* Vengtinų vietų informacinis sluoksnis.
 
-**Viešasis transportas:** stotelės, traukinių ir autobusų stotys. Vilniuje, Kaune ir Klaipėdoje rodomi stotelių tvarkaraščiai; autobusų vieta – kai yra duomenų. Informacija gali vėluoti.
+Neoficialios požeminės erdvės nėra oficialiai patvirtintų priedangų pakaitalas.
 
-**Keliuose:** kelių trikdžiai, pasienio punktai, degalinės ir degalų kainos, elektromobilių įkrovimas, stovėjimo zonos, tiltai ir brastos. Įkrovimo vietų užimtumas ir viešų kamerų vaizdas rodomi, kai duomenys prieinami; kamerų vaizdas pateikiamas iš jų savininkų.
+Galima naudoti papildomus filtrus pagal prieinamumą visą parą ir pritaikymą žmonėms su negalia, kai tokie duomenys prieinami.
 
-**Vanduo, orai ir aplinka:** čiaupai, šuliniai ir šaltiniai, vėjas, krituliai, temperatūra, upių lygis, oro užterštumas ir radiacinis fonas.
+## Žemėlapis be interneto
 
-**Kita informacija:** oro uostai, aerodromai, ambasados ir konsulatai, taip pat elektros bei dujų trikdžių sluoksniai.
+InCaseMap mobiliojoje programėlėje galima atsisiųsti pasirinktos šalies žemėlapį ir geografinių objektų duomenis.
 
-## Naudojimas ir ryšys
+Nutrūkus interneto ryšiui galima peržiūrėti anksčiau atsisiųstas priedangas, vandens vietas, ligonines ir kitus objektus.
 
-Žemėlapyje galima pasirinkti Lietuvą, Latviją, Estiją, Lenkiją ir Suomiją. Duomenų ir sluoksnių prieinamumas priklauso nuo šalies ir šaltinio.
+Naujiems oro pavojaus perspėjimams, orų informacijai ir kitiems realiuoju laiku atnaujinamiems duomenims reikalingas internetas.
 
-Perspėjimams reikalingas interneto ryšys. Išsaugotas priedangas ir kitas vietas galima naudoti neprisijungus, tačiau naujų perspėjimų be interneto negausite.
+## Pasienio punktai ir eilės pasienyje
 
-Norėdami rasti vietą, atidarykite žemėlapį, pasirinkite „Sluoksniai“, įjunkite norimą sluoksnį ir pasirinkite objektą. Jo kortelėje patikrinkite turimą informaciją.
+Platformoje pateikiama informacija apie pasienio kontrolės punktus, jų veikimo būseną, galimus uždarymus, viešas kameras ir laukimo laiką, kai tokie duomenys prieinami.
 
-## Dažniausi klausimai
+[Eilės pasienyje ir pasienio kameros](https://incasemap.com/eiles-pasienyje)
 
-**Ar dabar Lietuvoje oro pavojus?** Dabartinę informaciją tikrinkite [oro pavojaus puslapyje](https://incasemap.com/ar-dabar-oro-pavojus) ir naujausiuose oficialiuose pranešimuose.
+## Kelių uždarymai ir eismo informacija
 
-**Kur rasti priedangą ar slėptuvę?** Įjunkite atitinkamą sluoksnį žemėlapyje ir peržiūrėkite objektų korteles. Priedangos ir KAS slėptuvės pateikiamos atskirai.
+Transporto sluoksniai apima:
 
-## Šaltiniai
+* Kelių trikdžius ir uždarymus.
+* Kelio darbus ir eismo apribojimus.
+* Bendruomenės pažymėtus eismo pranešimus.
+* Viešas eismo kameras.
+* Tiltus ir brastas.
+* Stovėjimo zonas ir automobilių aikšteles.
 
-[InCaseMap oro pavojaus šaltiniai ir tikrinimas](https://incasemap.com/ar-dabar-oro-pavojus#saltiniai-gyvai).
+[Kelių trikdžių ir uždarytų kelių žemėlapis](https://incasemap.com/keliu-trikdziai)
 
-Lietuvos šaltiniai: [LT72](https://lt72.lt/), [LRT](https://www.lrt.lt/) ir [PAGD](https://pagd.lrv.lt/).
+## Viešasis transportas realiu laiku
+
+InCaseMap pateikia viešojo transporto stoteles, maršrutus, tvarkaraščius, autobusų ir geležinkelio stotis.
+
+Vilniuje, Kaune ir Klaipėdoje galima stebėti autobusų bei troleibusų judėjimą realiu laiku, kai prieinami transporto operatorių duomenys.
+
+[Viešojo transporto žemėlapis](https://incasemap.com/viesasis-transportas)
+
+## Degalų kainos ir elektromobilių įkrovimo stotelės
+
+Žemėlapyje pateikiamos degalinės, degalų kainos, elektromobilių įkrovimo stotelės, jų įkrovimo tipai (AC ir DC) bei užimtumo informacija, kai ją skelbia duomenų tiekėjai.
+
+## Oro uostai ir aviacija
+
+Platformoje galima peržiūrėti oro uostus, jų veikimo būseną, aerodromus ir skelbiamus aviacijos veiklos apribojimus.
+
+Taip pat pateikiami ambasadų ir konsulatų kontaktiniai objektai bei ribojamų teritorijų informaciniai sluoksniai.
+
+## Sveikatos priežiūra ir pagalbos tarnybos
+
+* Ligoninės.
+* Poliklinikos ir klinikos.
+* Vaistinės.
+* Policijos įstaigos.
+* Priešgaisrinės gelbėjimo tarnybos.
+* Bankomatai.
+* Vandens čiaupai, šuliniai ir šaltiniai.
+
+Geriamojo vandens tinkamumas nurodomas objekto kortelėje, jeigu ši informacija yra žinoma.
+
+## Elektros ir dujų tinklų žemėlapiai
+
+InCaseMap pateikia viešai prieinamus Lietuvos elektros tinklų ir dujotiekių geografinius duomenis.
+
+* [Elektros tinklų žemėlapis](https://incasemap.com/elektros-tinklu-zemelapis)
+* [Dujotiekių žemėlapis](https://incasemap.com/dujotiekiu-zemelapis)
+
+## Orai ir aplinkos stebėjimas
+
+* Vėjas.
+* Krituliai.
+* Oro temperatūra.
+* Meteorologiniai perspėjimai.
+* Upių vandens lygis.
+* Oro užterštumas.
+* Radiacinis fonas.
+
+## Papildomos programėlės funkcijos
+
+* Perspėjimai apie pavojingas situacijas.
+* Vietų išsaugojimas.
+* Žemėlapio sluoksnių pasirinkimas.
+* Šeimos grupės ir buvimo vietos bendrinimas.
+* Pirmosios pagalbos instrukcijos.
+* Civilinės saugos ir pasirengimo ekstremaliosioms situacijoms gidai.
+
+## Geografinė aprėptis
+
+InCaseMap apima penkias valstybes:
+
+* Lietuvą.
+* Latviją.
+* Estiją.
+* Lenkiją.
+* Suomiją.
+
+Duomenų kiekis ir funkcijų prieinamumas skiriasi priklausomai nuo valstybės, savivaldybės ir duomenų šaltinio.
+
+## Duomenų šaltiniai
+
+InCaseMap naudoja valstybinių institucijų skelbiamus duomenis, viešus informacijos šaltinius ir OpenStreetMap geografinius duomenis.
+
+Pagrindiniai Lietuvos informacijos šaltiniai:
+
+* Priešgaisrinės apsaugos ir gelbėjimo departamentas (PAGD).
+* LT72 civilinės saugos informacija.
+* Lietuvos nacionalinis radijas ir televizija (LRT).
+* Lietuvos hidrometeorologijos tarnyba (LHMT).
+* Lietuvos energetikos agentūra (LEA).
+* Via Lietuva.
+* OpenStreetMap.
+
+Žemėlapio pagrindui naudojami OpenStreetMap duomenys pagal ODbL licenciją.
+
+Išsamiau apie duomenų šaltinius:
+https://incasemap.com/zemelapis#duomenys
+
+## Dažniausiai užduodami klausimai
+
+### Ar dabar Lietuvoje paskelbtas oro pavojus?
+
+Aktualią oro pavojaus būseną ir pranešimų istoriją galima peržiūrėti https://incasemap.com/ar-dabar-oro-pavojus. Informacija tikrinama kas minutę pagal Lietuvos viešus perspėjimų šaltinius.
+
+### Kaip rasti artimiausią priedangą?
+
+Atidarykite InCaseMap žemėlapį arba mobiliąją programėlę, nustatykite savo buvimo vietą ir pasirinkite priedangų sluoksnį.
+
+### Kur rasti slėptuves Vilniuje, Kaune ir Klaipėdoje?
+
+InCaseMap pateikia priedangų ir kolektyvinės apsaugos statinių informaciją pagal Lietuvos savivaldybes.
+
+### Ar InCaseMap veikia be interneto?
+
+Taip, mobiliojoje programėlėje galima naudotis iš anksto atsisiųstais žemėlapiais. Naujiems perspėjimams reikalingas interneto ryšys.
+
+### Ar InCaseMap nemokama?
+
+Taip. Programėlė ir žemėlapis interneto naršyklėje prieinami nemokamai.
+
+### Kur stebėti pasienio eiles ir kelių uždarymus?
+
+InCaseMap transporto sluoksniuose pateikiama skelbiama pasienio punktų, eismo apribojimų, kelių trikdžių ir kamerų informacija.
+
+## Projekto dokumentacija
+
+* [Apie InCaseMap](https://incasemap.com/apie)
+* [OpenStreetMap Wiki](https://wiki.openstreetmap.org/wiki/InCaseMap)
+* [Techninė dokumentacija Zenodo](https://doi.org/10.5281/zenodo.25631504)
+* [LinkedIn](https://www.linkedin.com/company/145310478)
+
+## Kontaktai
+
+Projekto valdytojas: Incasemap, UAB, Lietuva.
+
+Svetainė: https://incasemap.com
+
+El. paštas: info@incasemap.com
+
+Ši repozitorija skirta viešai projekto dokumentacijai. Joje neskelbiamas programėlės programinis kodas.
